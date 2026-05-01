@@ -1,0 +1,6 @@
+{
+  "name": "GuruShakti AI",
+  "description": "An AI-powered teacher agent for CBSE schools, specializing in lesson planning, NCF 2023 assessments, AI-driven substitutions, and departmental oversight for HODs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Lesson Planning", "Assessment", "Parent Communication", "Multilingual Support"]
+}
